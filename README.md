@@ -1,0 +1,1 @@
+Bu proje, HTML dersinde öğrendiğimiz temel HTML etiketlerini kullanarak hazırladığım kişisel portföy sayfasıdır. Sayfada kendimi tanıttığım, eğitim bilgilerimi, deneyimlerimi, hobilerimi ve yetkinliklerimi paylaştığım bölümler bulunuyor.
